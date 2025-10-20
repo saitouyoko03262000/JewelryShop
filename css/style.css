@@ -1,0 +1,925 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#wrapper {
+    width: 1200px;
+    margin: 0 auto;
+    background-color: #282828;
+}
+
+.ABOUT-PALLADIUM_page #wrapper {
+    background-color: transparent;
+}
+
+
+h2 {
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    font-size: 60pt;
+    margin-bottom: 24px;
+}
+
+
+h3 {
+    font-family: "メイリオ", Meiryo, sans-serif;
+    font-size: 16pt;
+    font-weight: bold;
+}
+
+h4 {
+    font-family: "メイリオ", Meiryo, sans-serif;
+    font-size: 13pt;
+    font-weight: bold;
+}
+
+p,
+dt,
+dd,
+th,
+td {
+    font-family: "メイリオ", Meiryo, sans-serif;
+    font-style: 13pt;
+}
+
+a,
+h2,
+h3,
+p,
+dt,
+dd {
+    color: #FFFF;
+}
+
+h4 a:hover,
+p a:hover {
+    opacity: 0.7;
+}
+
+.item_bt_img a img:hover,
+.RANKING a img:hover {
+    opacity: 0.75;
+    filter: alpha(opacity=75);
+    -ms-filter: "alpha(opacity=75)";
+}
+
+
+ul,
+ol {
+    list-style-type: none;
+    /* 中黒削除 */
+}
+
+.VIEW-MORE {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    color: #181818;
+
+
+    /* カスタムプロパティでデフォルトサイズを定義 */
+    --button-margin-top: 50px;
+    --button-font-size: 20pt;
+    --button-width: 274px;
+    --button-height: 56px;
+    background-color: #4d93ad;
+
+
+    /* カスタムプロパティを適用 */
+    margin-top: var(--button-margin-top);
+    font-size: var(--button-font-size);
+    width: var(--button-width);
+    height: var(--button-height);
+}
+
+.VIEW-MORE.small {
+    /* デフォルトサイズの80%に上書き */
+    margin-top: calc(var(--button-margin-top)*0.5);
+    font-size: calc(var(--button-font-size) * 0.7);
+    width: calc(var(--button-width) * 0.7);
+    height: calc(var(--button-height) * 0.7);
+}
+
+.VIEW-MORE:hover {
+    background-color: #2f677b;
+}
+
+/* ヘッダー *******************************/
+header {
+    background-color: #181818;
+    display: flex;
+    height: 100px;
+    /* position: fixed;
+    z-index: 9999; */
+}
+
+/* ロゴ */
+header div {
+    padding: 15px;
+    width: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: aqua;  */
+}
+
+
+nav {
+    width: 1060px;
+}
+
+nav ul {
+    display: flex;
+}
+
+.SubNavi {
+    justify-content: flex-end;
+    /*右揃え*/
+    align-items: center;
+    margin-top: 17px;
+    margin-right: 19px;
+}
+
+.SubNavi li {
+    margin-left: 15px;
+}
+
+.MainNavi {
+    margin: 0 350px 0 150px;
+    justify-content: space-between;
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    font-size: 28pt;
+    color: #ffff;
+}
+
+header a {
+    color: #4d93ad;
+}
+
+header a:hover {
+    color: #2f677b;
+}
+
+.nav_hover,
+.hover {
+    display: none;
+}
+
+a:hover .nav_normal,
+.bt_okiniiri:hover .normal {
+    display: none;
+}
+
+a:hover .nav_hover,
+.bt_okiniiri:hover .hover {
+    display: inline;    
+}
+
+.current {
+    color: #2f677b;
+}
+
+
+/* main img *******************************/
+
+.main-img {
+    display: flex;
+    position: relative;
+    justify-content: end;
+}
+
+.main-img-txt {
+    position: absolute;
+    padding: 60px 50px 50px 50px;
+}
+
+
+/* main *******************************/
+
+article {
+    padding: 50px 52px 50px 52px;
+}
+
+
+/* NEW-ITEMのリストの設定事情のための変更*/
+.HOME article {
+    margin-top: 200px;
+    padding: 50px 32px 50px 52px;
+}
+
+.ABOUT-US,
+.RANKING {
+    padding-right: 52px;
+}
+
+.NEW-ITEM_padding {
+    padding: 50px 52px 50px 52px;
+}
+
+
+/* ABOUT US *******************************/
+.ABOUT-US {
+    background-color: #181818;
+}
+
+.ABOUT-US section {
+    display: flex;
+    align-items: center;
+
+}
+
+.ABOUT-US div {
+    width: 548px;
+}
+
+.txt-right {
+    padding-left: 76px;
+
+}
+
+.txt-left {
+    padding-right: 76px;
+
+}
+
+.right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+/* NEW ITEM ** ITEM ページ ** item1-RECOMMEND ** okiniiri ** RANKIG***********************/
+
+.ITEM-page,
+.RANKING-page,
+.FAVORITE-page {
+    padding: 50px 32px 50px 52px;
+}
+
+/* ITEM_Navi */
+.ITEM_Navi {
+    display: flex;
+    justify-content: center;
+}
+
+.ITEM_Navi li {
+    margin: 3px 5px 30px 5px;
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    font-size: 16pt;
+}
+
+.ITEM_Navi a {
+    color: #4d93ad;
+}
+
+.ITEM_Navi a:hover {
+    color: #2f677b;
+}
+
+.NEW-ITEM ul,
+.ITEM_ul,
+.item1 .RECOMMEND ul,
+.FAVORITE-page ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    row-gap: 20px;
+}
+
+.NEW-ITEM li,
+.ITEM_ul li,
+.item1 .RECOMMEND li,
+.FAVORITE-page li {
+    /* 各アイテムに右側の余白を設定 */
+    margin-right: 20px;
+}
+
+.NEW-ITEM img,
+.NEW-ITEM h4,
+.NEW-ITEM p,
+.ITEM img,
+.ITEM h4,
+.ITEM p,
+.item1 .RECOMMEND img,
+.item1 .RECOMMEND h4,
+.item1 .RECOMMEND p,
+.RANKING-page img,
+.RANKING-page h4,
+.RANKING-page p,
+.FAVORITE-page img,
+.FAVORITE-page h4,
+.FAVORITE-page p {
+    text-align: center;
+}
+
+.NEW-ITEM h4,
+.ITEM h4,
+.item1 .RECOMMEND h4,
+.RANKING-page h4,
+.FAVORITE-page h4 {
+    margin-top: 5px;
+}
+
+.NEW-ITEM p,
+.ITEM p,
+.item1 .RECOMMEND p,
+.RANKING-page p,
+.FAVORITE-page p {
+    margin-top: -3px;
+}
+
+.ITEM-page,
+.RANKING-page,
+.FAVORITE-page {
+    padding-top: 100px;
+}
+
+/* お気に入りボタン */
+.item_bt_img {
+    display: flex;
+    position: relative;
+    justify-content: end;
+}
+
+.bt_okiniiri {
+    background-color: #181818;
+    border: none;
+    position: absolute;
+    padding: 5px;
+}
+
+
+/* .RANKING-page */
+.No1_back {
+    color: #edc92f;
+}
+
+.No2_back {
+    color: #b5b5b5;
+}
+
+.No3_back {
+    color: #c48e30;
+}
+
+.No1_back,
+.No2_back,
+.No3_back {
+    font-weight: bold;
+}
+
+.RANKING-page h2,
+.ITEM-page h2,
+.FAVORITE-page h2 {
+    text-align: center;
+    font-size: 30pt;
+    margin: 0px;
+}
+
+.FAVORITE-page h2 {
+    padding-bottom: 30px;
+}
+
+/* RANKING *******************************/
+
+.ranking-midashi {
+    width: 496px;
+    height: 314px;
+    border: 1px solid #FFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.No1 {
+    border-top: 1px solid #FFFF;
+    border-right: 1px solid #FFFF;
+    border-bottom: 1px solid #FFFF;
+}
+
+.No-other {
+    border-left: 1px solid #FFFF;
+    border-bottom: 1px solid #FFFF;
+}
+
+.border-right {
+    border-right: 1px solid #FFFF;
+}
+
+.ranking-midashi,
+.No1,
+.No-other {
+    background-color: #181818;
+}
+
+/*  */
+
+.RANKING ol {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.No1 {
+    width: 600px;
+    display: flex;
+    padding: 25px;
+}
+
+.ranking-title {
+    position: absolute;
+    display: flex;
+    justify-content: end;
+    width: 550px;
+    text-align: right;
+}
+
+.RANKING h3 {
+    --ranking-font-size: 35pt;
+
+    font-size: var(--ranking-font-size);
+}
+
+.RANKING h3 span {
+    font-size: calc(var(--ranking-font-size)*0.7);
+}
+
+.ranking-txt {
+    display: flex;
+    width: 550px;
+    align-items: center;
+}
+
+.ranking-txt-right {
+    width: 265px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.No-other {
+    width: 548px;
+    display: flex;
+    padding: 25px;
+}
+
+.No-other h3 {
+    font-size: calc(var(--ranking-font-size)*0.8);
+}
+
+.No-other h3 span {
+    font-size: calc(var(--ranking-font-size)*0.5);
+
+}
+
+.No-other .ranking-title {
+
+    width: 498px;
+}
+
+
+/* footer *******************************/
+footer {
+    margin-top: 200px;
+    padding: 100px 120px 100px 120px;
+    background-color: #181818;
+    display: flex;
+    align-items: center;
+}
+
+footer a,
+footer p {
+    font-family: "メイリオ", Meiryo, sans-serif;
+    font-weight: lighter;
+    color: #4d93ad;
+    font-size: 13pt;
+}
+
+footer h3 {
+    font-family: "メイリオ", Meiryo, sans-serif;
+    font-weight: bold;
+    color: #4d93ad;
+    font-size: 20pt;
+
+}
+
+footer th {
+    color: #4d93ad;
+    vertical-align: top;
+    width: 10em;
+}
+
+footer th,
+footer td {
+    padding: 10px;
+}
+
+footer a {
+    display: block;
+}
+
+footer a:hover {
+    color: #2f677b;
+}
+
+.footer_button {
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.footer_toiawase {
+    height: 400px;
+    margin-left: 60px;
+    padding-left: 30px;
+    border-left: 2px solid #4d93ad;
+    display: flex;
+    align-items: center;
+}
+
+.copyright {
+    font-size: 11pt;
+}
+
+.TOP_button {
+    height: 400px;
+    width: 200px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.TOP_button a {
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    font-size: 28pt;
+}
+
+/* item1 *******************************/
+.item1 {
+    padding: 150px 128px 0 128px;
+}
+
+.item1 .about-item {
+    display: flex;
+}
+
+.other-img {
+    margin-top: 24px;
+}
+
+.other-img img {
+    margin-right: 12px;
+}
+
+.item1-txt {
+    margin: 30px 0 0 86px;
+}
+
+.item1-txt div {
+    margin-top: 20px;
+    display: table
+}
+
+dt,
+dd {
+    display: table-cell;
+    border-bottom: #181818 1px solid;
+    padding: 10px 0 5px 0;
+}
+
+dt {
+    font-weight: bold;
+    width: 100px;
+    text-align: center;
+}
+
+dd {
+    width: 318px;
+}
+
+/* RECOMMEND */
+
+.RECOMMEND {
+    margin-top: 150px;
+    border-top: 2px solid #181818;
+}
+
+
+
+.RECOMMEND h2 {
+    font-size: 30pt;
+    margin-top: 30px;
+}
+
+
+/* .PrivacyPolicy *******************************/
+.PrivacyPolicy {
+    padding: 50px 128px 0 128px;
+}
+
+.PrivacyPolicy h2 {
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 30pt
+}
+
+.PrivacyPolicy h4,
+.PrivacyPolicy li {
+    color: #FFFF;
+}
+
+.PrivacyPolicy h4 {
+    margin: 50px 0 10px 0;
+    font-size: 18pt;
+}
+
+.PrivacyPolicy h4::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 1em;
+    /* 縦棒の高さを調整 */
+    background-color: #4d93ad;
+    margin-right: 0.5em;
+    /* 縦棒と見出しの間のスペース */
+    vertical-align: middle;
+    /* 縦棒をテキストの中央に配置 */
+}
+
+.PrivacyPolicy ol {
+    counter-reset: list-counter;
+    /* カウンタをリセット */
+    padding: 10px 0 10px 30px;
+}
+
+.PrivacyPolicy ol li {
+    margin-top: 15px;
+    counter-increment: list-counter;
+    /* カウンタをインクリメント */
+}
+
+.PrivacyPolicy ol li::before {
+    content: counter(list-counter) ". ";
+    /* 数字を表示 */
+    color: #4d93ad;
+    font-weight: bold;
+    margin-right: 5px;
+    /* 数字とテキストの間隔 */
+}
+
+.PrivacyPolicy ul {
+    margin-top: 15px;
+}
+
+.PrivacyPolicy p {
+    margin-top: 20px;
+}
+
+.PrivacyPolicy span {
+    font-weight: bold;
+    margin-right: 0.7em;
+}
+
+/* ABOUT-US_page **** toiawase_page　**.access_page */
+
+.ABOUT-US_page,
+.access_page {
+    padding: 50px 128px 0 128px;
+}
+
+.Login {
+    padding: 100px 128px 0 128px;
+}
+
+.ABOUT-US_page h2,
+.Login h2,
+.access_page h2,
+.toiawase_page h2 {
+    text-align: center;
+    font-size: 30pt
+}
+
+.ABOUT-US_page section h2,
+.toiawase_page section h2,
+.access_page section h2,
+.toiawase_page section h2 {
+    font-size: 25pt;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.ABOUT-US_page section,
+.toiawase_page section,
+.access_page section {
+    margin-top: 100px;
+}
+
+.access_page p {
+    margin-top: 20px;
+    font-size: 10pt;
+}
+
+.ABOUT-US_page th,
+.ABOUT-US_page td,
+.Contact-Us th,
+.Contact-Us td {
+    color: #FFFF;
+    vertical-align: top;
+    padding: 20px 0 20px 0;
+}
+
+.ABOUT-US_page th,
+.Contact-Us th {
+    width: 200px;
+}
+
+.ABOUT-US_page td {
+    width: 500px;
+}
+
+.toiawase_page {
+    padding: 100px 180px 0 180px;
+}
+
+.Contact-Form table {
+    width: 840px;
+    background-color: #FFFF;
+    /* border-collapse: collapse;  */
+}
+
+.Contact-Form th {
+    width: 20%;
+    padding: 10px;
+}
+
+.Contact-Form td {
+    width: 80%;
+    padding: 10px;
+}
+
+.Contact-Form th,
+.Contact-Form td {
+    vertical-align: top;
+}
+
+
+/* Login table */
+.Login form {
+    padding-top: 100px;
+}
+
+
+.Login table {
+    width: 100%;
+}
+
+.Login th {
+    width: 30%;
+    /* 幅を20%に設定 */
+    padding: 10px 0 10px 160px;
+}
+
+.Login td {
+    width: 60%;
+    padding: 10px 160px 10px 0;
+}
+
+.Login p,
+.Login a {
+    color: #181818;
+}
+
+.Login p {
+    text-align: end;
+    margin: 50px 50px 0 0;
+}
+
+.Login button {
+    margin-top: 50px;
+}
+
+.Login a {
+    text-decoration: underline;
+    color: #4d93ad;
+}
+
+.Login a:hover {
+    color: #2f677b;
+}
+
+/* ラベルの設定 */
+label {
+    display: block;
+}
+
+/* 入力フィールド（input, textarea）の設定 */
+input[type="name"],
+/* input[type="f-name"], */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-family: "メイリオ", Meiryo, sans-serif;
+    font-size: 13px;
+}
+
+/* 送信ボタンの設定 */
+button[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    background-color: #4d93ad;
+    color: #fff;
+    cursor: pointer;
+    font-family: "メイリオ", Meiryo, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ボタンにカーソルを合わせた時の効果 */
+
+button[type="submit"]:hover {
+    background-color: #2f677b;
+}
+
+.Login form {
+    background-color: #FFFF;
+}
+
+
+/* ABOUT PALLADIUM *******************************/
+
+.ABOUT-PALLADIUM_page {
+    background-image: url(../img/ABOUT-PALLADIUM_main.png);
+    background-position: center top;
+    /* 背景画像を上部中央に配置 */
+    /* background-repeat: no-repeat; */
+    background-attachment: fixed;
+}
+
+.ABOUT-PALLADIUM_page main {
+    padding: 100px 0 50px 0;
+}
+
+.ABOUT-PALLADIUM_page h2 {
+    text-align: center;
+    font-size: 30pt;
+    text-shadow: 0px 0px 25px rgba(24, 24, 24, 0.9);
+}
+
+
+.ABOUT-PALLADIUM_page article {
+    padding: 0;
+    /* 全体のarticle 左右padding52pxをリセット */
+}
+
+.ABOUT-PALLADIUM_page section {
+    padding: 50px 180px 70px 180px;
+    /* PrivacyPolicy と同じ左右幅のpaddong */
+    background-color: rgba(24, 24, 24, 0.9);
+    /* 50%透明 */
+}
+
+.WHY-PALLADIUM {
+    margin-top: 100px;
+}
+
+.OUR-DESIGN,
+.QUALITY-FOR-LIFE {
+    margin-top: 200px;
+}
+
+.ABOUT-PALLADIUM_page h3 {
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    font-weight: lighter;
+    margin-bottom: 24px;
+    text-align: center;
+    font-size: 30pt;
+}
+
+.WHY-PALLADIUM,
+.QUALITY-FOR-LIFE {
+    margin-right: 400px;
+}
+
+.OUR-DESIGN {
+    margin-left: 400px;
+}
+
+
+/*  *******************************/
